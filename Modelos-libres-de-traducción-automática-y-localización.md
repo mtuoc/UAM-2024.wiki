@@ -34,7 +34,7 @@ Es interesante disposar de un Terminal de Linux/Unix en tu ordenador. Si trabaja
 
 Si trabajas en Windows 10 o superior puedes instalar el WSL (_Windows Subsystem for Linux_). Encontrarás muchos tutoriales de cómo instalarlo en tu ordenador, por ejemplo, [The Windows Subsystem for Linux in the Microsoft Store is now generally available on Windows 10 and 11](https://devblogs.microsoft.com/commandline/the-windows-subsystem-for-linux-in-the-microsoft-store-is-now-generally-available-on-windows-10-and-11/).
 
-# Intérprete de Python 3
+## Intérprete de Python 3
 
 Python es un lenguaje interpretado y para poder ejecutar programas es Pyhton es necesario disponer de un intérprete instalado en tu ordenador. Actualmente la versión que se utiliza más es la versión 3, que no es compatible con la versión 2. Si trabajas en Linux o en Mac seguro que tendrás el intérprete de Python 3 instalado en tu ordenador. En cambio, si trabajas en Windows, no tendrás instalado por defecto el intérprete.
 
