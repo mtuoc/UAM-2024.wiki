@@ -14,6 +14,8 @@ Antoni Oliver es catedrático de los estudios de Artes y Humanidades de la Unive
 
 [https://talent.uoc.edu/es/antoni-oliver-gonzalez.html](https://talent.uoc.edu/es/antoni-oliver-gonzalez.html)
 
+Puedes contactar con el docente al correo aoliverg@uoc.edu
+
 # Programas necesarios
 
 Para seguir la parte práctica de la sesión conviene tener instalados en el ordenador los siguientes programas (todos ellos funcionan tanto en Windows como en Linux y Mac)
@@ -23,5 +25,13 @@ Para seguir la parte práctica de la sesión conviene tener instalados en el ord
 
 
 # Programas optativos
+
+Los siguientes programas y aplicaciones no serán necesarios para seguir la sesión presencial, pero sí para replicar las actividades posteriormente a la sesión.
+
+## Terminal de Linux
+
+Es interesante disposar de un Terminal de Linux/Unix en tu ordenador. Si trabaja en Linux o bien en MacOS, ya tienes directamente el terminal instalado en tu ordenador. Además de tenerlo instalado, es necesario saber algunas instrucciones básicas de Unix para poder trabajar con el terminal. Tienes a tu disposición el siguiente tutorial (y muchos otros disponibles en Internet):  [Instrucciones básicas de Unix](https://github.com/mtuoc/seminario_online_TAN/wiki/Instrucciones-b%C3%A1sicas-de-Unix).
+
+Si trabajas en Windows 10 o superior puedes instalar el WSL (_Windows Subsystem for Linux_). Encontrarás muchos tutoriales de cómo instalarlo en tu ordenador, por ejemplo, [The Windows Subsystem for Linux in the Microsoft Store is now generally available on Windows 10 and 11](https://devblogs.microsoft.com/commandline/the-windows-subsystem-for-linux-in-the-microsoft-store-is-now-generally-available-on-windows-10-and-11/).
 
 
