@@ -16,8 +16,7 @@ El archivo properties que traduciremos lo puedes descargar de este [enlace](http
 
 El plugin de MTUOC para OmegaT lo puedes descargar de este [enlace](https://github.com/mtuoc/MTUOC-OmegaT-plugin/releases/download/v0.1.0/MtuocTranslatePlugin-0.1.0.jar)
 
-Puedes acceder a todos los archivos de la sesión (cuidado, es un zip de 5.8 GB) de este [enlace](http://lpg.uoc.edu/UAM-2024/UAM-TA-aoliverg-2024.zip). Si no se inicia la descarga copia la dirección del enlace y engánchala en el navegador.
-
+Puedes acceder a todos los archivos de la sesión (cuidado, es un zip de 5.8 GB) de este [enlace](http://lpg.uoc.edu/UAM-2024/UAM-TA-aoliverg-2024.zip). Si no se inicia la descarga copia la dirección del enlace y engánchala en el navegador. No es obligatorio descargar todos estos archivos. Hazlo únicamente si quieres replicar todas las actividades que se han mostrado en clase.
 
 # Bionota del docente
 
