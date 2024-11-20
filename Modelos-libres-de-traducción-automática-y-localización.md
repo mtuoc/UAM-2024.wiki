@@ -6,6 +6,19 @@ Aunque la sesión será práctica, mediante demostraciones que realizará el pro
 
 La sesión está programada para el viernes 22 de noviembre de 2024 entre 15 y 17 horas.
 
+# Presentación
+
+Puedes acceder a la presentación desde los siguientes enlaces: [pdf](https://github.com/mtuoc/UAM-2024/blob/main/UAM-TA-localizacion.pdf), [pptx](https://github.com/mtuoc/UAM-2024/raw/refs/heads/main/UAM-TA-localizacion.pptx)
+
+# Archivos de la sesión
+
+El archivo properties que traduciremos lo puedes descargar de este [enlace](https://github.com/mtuoc/UAM-2024/blob/main/Bundle.properties)
+
+El plugin de MTUOC para OmegaT lo puedes descargar de este [enlace](https://github.com/mtuoc/MTUOC-OmegaT-plugin/releases/download/v0.1.0/MtuocTranslatePlugin-0.1.0.jar)
+
+Puedes acceder a todos los archivos de la sesión (cuidado, es un zip de 5.8 GB) de este [enlace](http://lpg.uoc.edu/UAM-2024/UAM-TA-aoliverg-2024.zip). Si no se inicia la descarga copia la dirección del enlace y engánchala en el navegador.
+
+
 # Bionota del docente
 
 Antoni Oliver es catedrático de los estudios de Artes y Humanidades de la Universitat Oberta de Catalunya (UOC), donde dirige el máster universitario en Traducción y tecnologías. Sus áreas de investigación principales son la traducción automática, las herramientas de traducción y la extracción automática de terminología.
