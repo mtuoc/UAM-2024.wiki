@@ -20,7 +20,7 @@ Puedes acceder a todos los archivos de la sesión (cuidado, es un zip de 5.8 GB)
 
 # Bionota del docente
 
-Antoni Oliver es catedrático de los estudios de Artes y Humanidades de la Universitat Oberta de Catalunya (UOC), donde dirige el máster universitario en Traducción y tecnologías. Sus áreas de investigación principales son la traducción automática, las herramientas de traducción y la extracción automática de terminología.
+Antoni Oliver es profesor agregado de los estudios de Artes y Humanidades de la Universitat Oberta de Catalunya (UOC), donde dirige el máster universitario en Traducción y tecnologías. Sus áreas de investigación principales son la traducción automática, las herramientas de traducción y la extracción automática de terminología.
 
 [https://orcid.org/0000-0001-8399-3770](https://orcid.org/0000-0001-8399-3770)
 
